@@ -1,0 +1,51 @@
+{
+  "name": "dsh-model-picker-search",
+  "version": "0.1.1",
+  "description": "Model picker with search and provider filters for DeepSeek Harness — replaces the composer model menu with a searchable, provider-filterable list.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/client.js",
+    "cordis.patch.yml"
+  ],
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "model",
+    "picker",
+    "search",
+    "filter",
+    "ui"
+  ],
+  "license": "MIT",
+  "author": "imdeniil",
+  "homepage": "https://github.com/imdeniil/dsh-model-picker-search#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imdeniil/dsh-model-picker-search.git"
+  },
+  "bugs": {
+    "url": "https://github.com/imdeniil/dsh-model-picker-search/issues"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-runtime",
+        "@deepseek-ai/dsh-client-ui-model-selection",
+        "@deepseek-ai/dsh-client-ui-primitives"
+      ],
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}
