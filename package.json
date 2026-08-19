@@ -1,6 +1,6 @@
 {
   "name": "dsh-model-picker-search",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Model picker with search and provider filters for DeepSeek Harness — replaces the composer model menu with a searchable, provider-filterable list.",
   "type": "module",
   "main": "lib/index.js",
